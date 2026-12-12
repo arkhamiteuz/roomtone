@@ -38,3 +38,7 @@ The worker traces a deterministic Fibonacci sphere with 15,000 rays by default a
 RT60 uses room-wide band energy decay with a finite-bounce correction for reflective rooms. EDT and C80 come from the synthesized microphone IR. Axial modes use the room bounds and provide approximate frequencies in irregular rooms. The low-band map combines geometric energy and a standing-wave approximation. These metrics support virtual comparisons. Results can vary with geometry, source and mic placement, ray count, and the assumed material coefficients. [Decay and clarity metric definitions](https://www.mathworks.com/help/audio/ref/rt60.html)
 
 The production build loads the Three.js renderer when the 3D view is first opened. For static hosting, serve the contents of `dist/` over HTTP(S).
+
+## License
+
+The project source code is licensed under the [MIT License](LICENSE).

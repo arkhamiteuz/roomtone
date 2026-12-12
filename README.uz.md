@@ -29,3 +29,7 @@ Vite ko‘rsatgan manzilni oching. Sinovlar uchun `npm test`, statik versiyani y
 - **Xonani yaxshilash** tugmasi aks-sadoni kamaytirish uchun panellarni sinab ko‘radi. Avvalgi holatga qaytish mumkin.
 
 Til yoki rejim o‘zgarganda joriy xona va tanlangan ovoz saqlanadi. Akustik o‘lchovlar xona modeli, materiallar hamda karnay va mikrofon joylashuvi asosida taxmin qilinadi.
+
+## Litsenziya
+
+Loyihaning manba kodi [MIT litsenziyasi](LICENSE) asosida tarqatiladi.
