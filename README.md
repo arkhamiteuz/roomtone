@@ -4,6 +4,12 @@
 
 Roomtone is a local room acoustics simulator and auralization workstation built with Vite, React, TypeScript, Tailwind CSS, Three.js, Web Workers, and Web Audio. Audio uploads are decoded in the browser.
 
+## Preview
+
+[Open live demo](https://arkhamiteuz.github.io/roomtone/)
+
+[![Roomtone interface](docs/preview.jpg)](https://arkhamiteuz.github.io/roomtone/)
+
 ## Run locally
 
 From the project directory, use Node 22.12+ or a newer supported release.

@@ -4,6 +4,12 @@
 
 Roomtone — xona akustikasini sinash uchun brauzer ilovasi. Xonani 2D yoki 3D ko‘rinishda oching, karnay va tinglash joyini siljiting hamda ovoz xonada qanday eshitilishini tekshiring. Yuklangan MP3 va WAV fayllari brauzerning o‘zida ochiladi.
 
+## Jonli demo
+
+[Jonli demoni ochish](https://arkhamiteuz.github.io/roomtone/?lang=uz)
+
+[![Roomtone interfeysi](docs/preview.jpg)](https://arkhamiteuz.github.io/roomtone/?lang=uz)
+
 ## Ishga tushirish
 
 Loyiha papkasida Node.js 22.12 yoki undan yangi mos versiya bilan quyidagi buyruqlarni bajaring.
